@@ -1,0 +1,15 @@
+flet
+python-mpv
+Pillow
+yt-dlp
+sqlalchemy
+pyinstaller
+# Windows のみ
+pywin32; sys_platform == "win32"
+winsdk; sys_platform == "win32"
+
+# Linux のみ
+# dbus-python はシステムパッケージ推奨のため pip install 非推奨
+# sudo apt install python3-dbus python3-gi  (Ubuntu / Debian)
+# sudo dnf install python3-dbus python3-gobject  (Fedora)
+# sudo pacman -S python-dbus python-gobject  (Arch)
