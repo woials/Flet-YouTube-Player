@@ -100,7 +100,7 @@ def search_videos(query, max_result):
 def search_music(query, max_result):
 
     search_query = f"{query} album"
-    cmd = ["yt-dlp", "-j", "--flat-playlist", f"ytsearch{max_result}:{search_query}"]
+    cmd = [_yt_dlp_path(), "-j", "--flat-playlist", f"ytsearch{max_result}:{search_query}"]
     # コマンドを実行
     result = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
     videos = []
